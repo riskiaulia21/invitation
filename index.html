@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<style>body{margin:0}[hidden]{display:none!important}</style>
+<title>Undangan Cokuw dan Devi</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="claude:search" content="Undangan pernikahan digital Cokuw dan Devi. Tamu membuka sampul, memutar musik, melihat galeri foto, lokasi akad, amplop digital, dan mengirim konfirmasi kehadiran. Bergaya navy, emas, dan krem.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Great+Vibes&family=Amiri&family=Jost:wght@300;400;500&display=swap">
+<style>
+/* satu kolom seperti layar HP; tampilan tunggal navy-emas-krem */
+:root{--navy:#111d42;--navy2:#1b2c63;--gold:#b08a45;--goldl:#e2c88f;--cream:#f5ecdf;--paper:#fbf7f0;--ink:#232a40;
+--disp:"Cormorant Garamond",Georgia,serif;--script:"Great Vibes",cursive;--body:Jost,system-ui,sans-serif}
+*{box-sizing:border-box}
+body{background:var(--navy);color:var(--ink);font:300 16px/1.65 var(--body)}
+main{max-width:480px;margin:0 auto;background:var(--paper)}
+section{padding-block:56px;padding-left:max(24px,env(safe-area-inset-left,0px));padding-right:max(24px,env(safe-area-inset-right,0px));text-align:center}
+.dark{background:var(--navy);color:var(--cream)} .tan{background:var(--cream)}
+h2{font:600 2rem/1.2 var(--disp);margin:0 0 20px;text-wrap:balance}
+.script{font:400 3.4rem/1.15 var(--script);color:var(--gold);margin:8px 0}
+.dark .script{color:var(--goldl)}
+.kicker{font:500 .75rem var(--body);letter-spacing:.3em;text-transform:uppercase}
+p{margin:0 0 14px}
+img{display:block;width:100%;height:auto}
+.btn{display:inline-block;border:1px solid var(--gold);background:var(--gold);color:var(--navy);font:500 .9rem var(--body);padding:11px 24px;border-radius:40px;text-decoration:none;cursor:pointer}
+.btn.line{background:none;color:inherit}
+:focus-visible{outline:2px solid var(--goldl);outline-offset:3px}
+#cover{position:fixed;inset:0;z-index:20;max-width:480px;margin:0 auto;overflow:hidden;color:#fff;text-align:center;transition:transform .9s ease,visibility .9s;background:var(--navy)}
+#cover.open{transform:translateY(-100%);visibility:hidden}
+#cover>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 35%}
+#cover>div{position:relative;height:100%;display:flex;flex-direction:column;justify-content:space-between;align-items:center;padding:calc(env(safe-area-inset-top,0px) + 3vh) 16px calc(env(safe-area-inset-bottom,0px) + 3vh);background:linear-gradient(#0009,#0000 26%,#0000 62%,#000a);text-shadow:0 1px 6px #000b}
+#cover p{margin:0}
+#cover h1{font:400 2.7rem/1.2 var(--script);margin:0}
+#cover .of{font:600 1.05rem var(--disp)}
+.guest{width:100%;background:#ffffff38;backdrop-filter:blur(5px);border-radius:14px;padding:10px;margin-bottom:12px}
+#tamu{font:600 1.5rem var(--disp);overflow-wrap:anywhere}
+#cover .btn{background:#ffffff38;border-color:#fff;color:#fff}
+.count{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:0 0 26px}
+.count span{border:1px solid var(--gold);border-radius:40px 40px 8px 8px;padding:16px 0 10px;font-size:.75rem}
+.count b{display:block;font:600 1.9rem var(--disp);font-variant-numeric:tabular-nums}
+.arab{font:400 1.5rem/2.3 Amiri,serif;direction:rtl}
+.person img{width:min(100%,260px);aspect-ratio:4/5;object-fit:cover;object-position:top;margin:0 auto 14px;border-radius:200px 200px 8px 8px;border:1px solid var(--gold);padding:6px}
+.person h3{font:600 1.6rem/1.25 var(--disp);margin:0 0 8px}
+.person a{color:var(--navy2);overflow-wrap:anywhere}
+.amp{font:400 4rem var(--script);color:var(--gold);margin:20px 0}
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.gal button{padding:0;border:0;background:none;cursor:pointer;min-width:0}
+.gal img{aspect-ratio:9/16;object-fit:cover;border-radius:6px}
+.card{border:1px solid var(--gold);border-radius:200px 200px 12px 12px;padding:54px 20px 28px}
+.date{font:600 2.3rem/1.2 var(--disp);margin:8px 0}
+.rek{border:1px solid var(--gold);border-radius:12px;padding:18px;margin-bottom:14px;display:flex;flex-direction:column;align-items:center;gap:4px}
+.rek b{font:600 1.7rem var(--disp);font-variant-numeric:tabular-nums;user-select:all}
+form{display:grid;gap:12px;text-align:left}
+label{display:grid;gap:4px;font-size:.85rem;font-weight:400}
+input,select,textarea{width:100%;font:300 16px var(--body);padding:11px 12px;border:1px solid var(--gold);border-radius:8px;background:var(--paper);color:var(--ink)}
+#music{position:fixed;z-index:15;right:calc(env(safe-area-inset-right,0px) + 14px);bottom:calc(env(safe-area-inset-bottom,0px) + 14px);width:48px;height:48px;border-radius:50%;border:1px solid var(--gold);background:var(--navy);color:var(--goldl);font-size:1.3rem;cursor:pointer}
+#box{position:fixed;inset:0;z-index:30;background:#070c1df2;display:flex;align-items:center;justify-content:center;padding:56px 12px}
+#box img{max-width:100%;max-height:100%;width:auto;height:100%;object-fit:contain}
+#box button{position:absolute;background:none;border:0;color:var(--cream);font-size:2rem;padding:10px 18px;cursor:pointer}
+@media (prefers-reduced-motion:reduce){#cover{transition:none}}
+/* latar foto berganti dan animasi masuk */
+#bg{position:fixed;inset:0;z-index:-1;max-width:480px;margin:0 auto;overflow:hidden}
+#bg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.6s,transform 7s linear}
+#bg img.on{opacity:1;transform:scale(1.07)}
+main{background:transparent}
+main section{background:#111d429e;color:var(--cream);text-shadow:0 1px 5px #000a}
+main section.tan{background:#111d427a}
+main section.dark{background:#111d42b8}
+main .script{color:var(--goldl)}
+main .person a{color:var(--goldl)}
+main form{text-shadow:none}
+.rv{opacity:0}
+.rv.in{animation:rise 1s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(36px)}to{opacity:1;transform:none}}
+#cover header{animation:drop 1.2s ease both}
+#cover footer{animation:rise 1.2s .5s ease both}
+@keyframes drop{from{opacity:0;transform:translateY(-36px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1}.rv.in,#cover header,#cover footer{animation:none}#bg img{transition:none}#bg img.on{transform:none}}
+</style>
+
+</head>
+<body>
+<div id="cover">
+ <img src="foto/galeri-02.jpg" alt="Andi duduk dan Devi berdiri di sampingnya">
+ <div>
+  <header><p class="of">The Wedding Of</p><h1>Cokuw &amp; Devi</h1></header>
+  <footer style="width:100%">
+   <div class="guest"><p>Kepada Yth:</p><p>Bapak/Ibu/Saudara/i</p><p id="tamu">Tamu Undangan</p></div>
+   <button type="button" class="btn" id="buka">✉ Buka Undangan</button>
+  </footer>
+ </div>
+</div>
+
+<div id="bg" aria-hidden="true"><img src="foto/galeri-07.jpg" alt="" class=on><img src="foto/galeri-01.jpg" alt=""><img src="foto/galeri-13.jpg" alt=""><img src="foto/galeri-15.jpg" alt=""><img src="foto/galeri-03.jpg" alt=""><img src="foto/galeri-11.jpg" alt=""></div>
+
+<main>
+<section class="tan">
+ <p class="date">08 / 01 / 27</p>
+ <div class="count" id="count"><span><b id="d">0</b>Hari</span><span><b id="h">0</b>Jam</span><span><b id="m">0</b>Menit</span><span><b id="s">0</b>Detik</span></div>
+ <a class="btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Akad+Nikah+Cokuw+%26+Devi&dates=20270108T020000Z/20270108T040000Z&location=-6.3374493%2C106.0890106&details=Akad+Nikah+Andi+Nugraha+Rana+%26+Devi+Nurlelita+Sari" target="_blank" rel="noopener">Simpan ke Kalender</a>
+</section>
+
+<section class="dark">
+ <p class="arab" lang="ar">وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً ۚ إِنَّ فِي ذَٰلِكَ لَآيَاتٍ لِّقَوْمٍ يَتَفَكَّرُونَ</p>
+ <p>“Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan untukmu pasangan dari jenismu sendiri, agar kamu merasa tenteram kepadanya, dan Dia menjadikan di antaramu rasa kasih dan sayang. Sungguh, pada yang demikian itu terdapat tanda-tanda bagi kaum yang berpikir.”</p>
+ <p class="kicker">QS. Ar-Rum: 21</p>
+</section>
+
+<section><p class="script">Our Gallery</p><div class="gal"><button type="button" data-i="1"><img src="foto/galeri-01.jpg" alt="Foto Cokuw dan Devi 1" loading="lazy"></button><button type="button" data-i="2"><img src="foto/galeri-02.jpg" alt="Foto Cokuw dan Devi 2" loading="lazy"></button><button type="button" data-i="3"><img src="foto/galeri-03.jpg" alt="Foto Cokuw dan Devi 3" loading="lazy"></button><button type="button" data-i="4"><img src="foto/galeri-04.jpg" alt="Foto Cokuw dan Devi 4" loading="lazy"></button><button type="button" data-i="5"><img src="foto/galeri-05.jpg" alt="Foto Cokuw dan Devi 5" loading="lazy"></button><button type="button" data-i="6"><img src="foto/galeri-06.jpg" alt="Foto Cokuw dan Devi 6" loading="lazy"></button><button type="button" data-i="7"><img src="foto/galeri-07.jpg" alt="Foto Cokuw dan Devi 7" loading="lazy"></button><button type="button" data-i="8"><img src="foto/galeri-08.jpg" alt="Foto Cokuw dan Devi 8" loading="lazy"></button><button type="button" data-i="9"><img src="foto/galeri-09.jpg" alt="Foto Cokuw dan Devi 9" loading="lazy"></button><button type="button" data-i="10"><img src="foto/galeri-10.jpg" alt="Foto Cokuw dan Devi 10" loading="lazy"></button><button type="button" data-i="11"><img src="foto/galeri-11.jpg" alt="Foto Cokuw dan Devi 11" loading="lazy"></button><button type="button" data-i="12"><img src="foto/galeri-12.jpg" alt="Foto Cokuw dan Devi 12" loading="lazy"></button><button type="button" data-i="13"><img src="foto/galeri-13.jpg" alt="Foto Cokuw dan Devi 13" loading="lazy"></button><button type="button" data-i="14"><img src="foto/galeri-14.jpg" alt="Foto Cokuw dan Devi 14" loading="lazy"></button><button type="button" data-i="15"><img src="foto/galeri-15.jpg" alt="Foto Cokuw dan Devi 15" loading="lazy"></button><button type="button" data-i="16"><img src="foto/galeri-16.jpg" alt="Foto Cokuw dan Devi 16" loading="lazy"></button></div></section>
+
+<section>
+ <h2>Assalamu’alaikum Warahmatullahi Wabarakatuh</h2>
+ <p>Dengan memohon rahmat dan ridho Allah SWT, kami bermaksud mengundang Bapak/Ibu/Saudara/i untuk menghadiri pernikahan kami.</p>
+ <div class="person" style="margin-top:32px">
+  <img src="foto/andi.jpg" alt="Andi Nugraha Rana">
+  <h3>Andi Nugraha Rana, S.H., M.Si.</h3>
+  <p>Putra keempat dari<br>Alm. H. Asdjudin Rana<br>&amp; Hj. Irhanna Yahya</p>
+  <a href="https://instagram.com/Nugraha_and1" target="_blank" rel="noopener">Instagram @Nugraha_and1</a>
+ </div>
+ <p class="amp">&amp;</p>
+ <div class="person">
+  <img src="foto/devi.jpg" alt="Devi Nurlelita Sari">
+  <h3>Devi Nurlelita Sari, S.Kom.</h3>
+  <p>Putri kedua dari<br>Alm. H. Dudi Kusnadi<br>&amp; Hj. Siti Sutarmi</p>
+  <a href="https://instagram.com/DeviKusnadi" target="_blank" rel="noopener">Instagram @DeviKusnadi</a>
+ </div>
+</section>
+
+<section class="tan"><div class="card">
+ <p class="script">Akad Nikah</p>
+ <p class="date">Jumat<br>8 Januari 2027</p>
+ <p>Pukul 09.00 WIB</p>
+ <p style="margin-top:20px"><b style="font-weight:500">Kediaman Mempelai Wanita</b><br>Kp. Sukatani RT 003 RW 003, Desa Ciputri, Kec. Kaduhejo, Kab. Pandeglang, Banten</p>
+ <a class="btn" href="https://www.google.com/maps?q=-6.3374493,106.0890106&z=17&hl=id" target="_blank" rel="noopener">Buka Google Maps</a>
+</div></section>
+
+<section class="dark">
+ <h2>Amplop Digital</h2>
+ <p>Doa restu Anda sangat berarti bagi kami. Jika ingin memberi tanda kasih, dapat melalui:</p>
+ <div class="rek"><small>Bank BRI</small><b>149401000235506</b><span>a.n. Andi Nugraha Rana</span><button type="button" class="btn line copy" data-v="149401000235506">Salin nomor</button></div><div class="rek"><small>Bank BSI</small><b>7307582777</b><span>a.n. Andi Nugraha Rana</span><button type="button" class="btn line copy" data-v="7307582777">Salin nomor</button></div><div class="rek"><small>DANA / OVO</small><b>081384200234</b><button type="button" class="btn line copy" data-v="081384200234">Salin nomor</button></div>
+</section>
+
+<section class="tan">
+ <h2>Konfirmasi &amp; Ucapan</h2>
+ <form id="rsvp">
+  <label>Nama<input id="nama" required></label>
+  <label>Kehadiran<select id="hadir"><option>Hadir</option><option>Tidak Hadir</option><option>Masih Ragu</option></select></label>
+  <label>Jumlah tamu<select id="jml"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></label>
+  <label>Ucapan dan doa<textarea id="pesan" rows="4" required></textarea></label>
+  <button class="btn">Kirim lewat WhatsApp</button>
+  <p id="info" role="status" style="text-align:center;margin:0"></p>
+ </form>
+</section>
+
+<section class="dark">
+ <p>Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu.</p>
+ <p>Wassalamu’alaikum Warahmatullahi Wabarakatuh</p>
+ <p class="script">Cokuw &amp; Devi</p>
+</section>
+</main>
+
+<audio id="audio" src="musik.mp3" loop preload="none"></audio>
+<button type="button" id="music" aria-label="Putar atau hentikan musik" hidden>♪</button>
+<div id="box" role="dialog" aria-label="Foto" hidden><img id="big" alt="">
+ <button type="button" id="x" style="top:8px;right:8px" aria-label="Tutup">×</button>
+ <button type="button" id="prev" style="left:0;bottom:0" aria-label="Sebelumnya">‹</button>
+ <button type="button" id="next" style="right:0;bottom:0" aria-label="Berikutnya">›</button></div>
+
+<script>
+const WA="6281384200234"; // nomor penerima konfirmasi RSVP
+const $=id=>document.getElementById(id);
+const to=new URLSearchParams(location.search).get("to");
+if(to){$("tamu").textContent=to;$("nama").value=to}
+const au=$("audio"),mb=$("music");
+const mark=()=>mb.textContent=au.paused?"♪":"❚❚";
+au.onplay=au.onpause=mark;
+document.documentElement.style.overflow="hidden";
+$("buka").onclick=()=>{$("cover").classList.add("open");document.documentElement.style.overflow="";mb.hidden=false;reveal();au.play().catch(mark)};
+mb.onclick=()=>au.paused?au.play().catch(mark):au.pause();
+const T=new Date("2027-01-08T09:00:00+07:00");
+function tick(){let s=Math.max(0,Math.floor((T-Date.now())/1000));
+$("d").textContent=Math.floor(s/86400);$("h").textContent=Math.floor(s/3600)%24;$("m").textContent=Math.floor(s/60)%60;$("s").textContent=s%60}
+tick();setInterval(tick,1000);
+let cur=1;const show=i=>{cur=(i+15)%16+1;$("big").src="foto/galeri-"+String(cur).padStart(2,"0")+".jpg";$("box").hidden=false};
+document.querySelectorAll(".gal button").forEach(b=>b.onclick=()=>show(+b.dataset.i));
+$("x").onclick=()=>$("box").hidden=true;$("prev").onclick=()=>show(cur-1);$("next").onclick=()=>show(cur+1);
+addEventListener("keydown",e=>{if($("box").hidden)return;if(e.key==="Escape")$("x").click();if(e.key==="ArrowLeft")show(cur-1);if(e.key==="ArrowRight")show(cur+1)});
+document.querySelectorAll(".copy").forEach(b=>b.onclick=()=>{
+const sel=()=>{getSelection().selectAllChildren(b.parentNode.querySelector("b"));b.textContent="Nomor dipilih, salin manual"};
+navigator.clipboard?navigator.clipboard.writeText(b.dataset.v).then(()=>b.textContent="Tersalin",sel):sel()});
+$("rsvp").onsubmit=e=>{e.preventDefault();
+const t=`Konfirmasi undangan Cokuw & Devi\nNama: ${$("nama").value}\nKehadiran: ${$("hadir").value}\nJumlah tamu: ${$("jml").value}\nUcapan: ${$("pesan").value}`;
+window.open("https://wa.me/"+WA+"?text="+encodeURIComponent(t),"_blank");
+$("info").textContent="Lanjutkan dengan menekan kirim di WhatsApp."};
+const slides=[...document.querySelectorAll("#bg img")];let n=0;
+setInterval(()=>{slides[n].classList.remove("on");n=(n+1)%slides.length;slides[n].classList.add("on")},5000);
+function reveal(){if(!window.IntersectionObserver)return;
+const els=document.querySelectorAll("main section>*:not(.person):not(.card):not(.gal),.person>*,.card>*,.gal>button");
+const io=new IntersectionObserver(list=>{let k=0;list.forEach(x=>{if(!x.isIntersecting)return;x.target.style.animationDelay=(k++*.15)+"s";x.target.classList.add("in");io.unobserve(x.target)})},{threshold:.1});
+els.forEach(el=>{el.classList.add("rv");io.observe(el)})}
+</script>
+</body>
+</html>
